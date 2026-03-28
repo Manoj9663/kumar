@@ -1,0 +1,8 @@
+2026-03-27 21:27:27,316 - ERROR - Error during execution: No module named 'seaborn'
+2026-03-27 21:29:56,523 - ERROR - Error during execution: No module named 'tensorflow'
+2026-03-27 21:34:23,831 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-27 21:34:43,236 - INFO - Pipeline executed successfully.
+2026-03-27 21:37:07,153 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-27 21:37:25,346 - INFO - Pipeline executed successfully.
+2026-03-27 21:53:18,498 - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-03-27 21:53:35,396 - INFO - Pipeline executed successfully.
